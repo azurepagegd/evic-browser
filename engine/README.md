@@ -2,7 +2,7 @@
 
 Evic Browser contains the Gecko engine, release 162.0. That engine is open source under the [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/), and its full source code is at <https://hg.mozilla.org/releases/mozilla-release>.
 
-This folder holds the files of it that Evic Browser 0.9.0 changed. They stay under their own licence, which each file names where it has one.
+This folder holds the files of it that Evic Browser changed. They stay under their own licence, which each file names where it has one.
 
 - `toolkit` holds the changed files from `app/omni.ja`
 - `browser` holds the changed files from `app/browser/omni.ja`

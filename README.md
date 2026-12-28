@@ -29,4 +29,4 @@ Google does not allow signing in from Evic yet. You may see "This browser or app
 - Questions and problems: notazurerl@evicmail.com
 
 Evic Browser is not open source. This page holds its releases, and the open-source files that it changed. © 2026 Evic. All rights reserved.
-It contains open-source parts, which keep their own licences. See `Licences.txt` in Evic's program folder, and [all licences](engine/licences.html).
+It contains open-source parts, which keep their own licences. See [Licences.txt](Licences.txt), which is also in Evic's program folder, and [all licences](engine/licences.html).

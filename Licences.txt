@@ -1,0 +1,6 @@
+Evic Browser
+
+Evic contains open-source software, among it the Gecko engine under the Mozilla Public License 2.0 (https://www.mozilla.org/MPL/2.0/).
+The source code of that engine, release 162.0: https://hg.mozilla.org/releases/mozilla-release
+The files of it that Evic changed can be had from the Evic Browser page: https://github.com/azurepagegd/evic-browser
+All its licences: https://github.com/azurepagegd/evic-browser/blob/main/engine/licences.html
