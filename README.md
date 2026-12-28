@@ -13,7 +13,6 @@ A calm, light web browser for Windows.
 - Ad, tracker and cookie pop-up blocking is built in
 - Runs most extensions made for Chrome
 - Websites stay silent until you click on them
-- Browse for Me writes one page with sources from a web search, with your own OpenRouter key and the AI model you choose
 
 ## Download
 
