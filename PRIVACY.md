@@ -12,9 +12,9 @@ Evic Browser is a web browser for Windows. This policy says what it keeps, what 
 
 Evic saves these in your Windows user folder:
 
-- History, bookmarks, archived tabs, open tabs, downloads list, settings and to-do list
+- History, bookmarks, archived tabs, open tabs, downloads list, settings, shortcuts with their icons, and to-do list
 - Cookies and other data that websites store
-- Passwords you choose to save, your own details for filling in forms, and your Claude API key if you add one. They are encrypted, but the key is kept in the same folder. Anyone who can use your Windows account could read them
+- Passwords you choose to save, your own details for filling in forms, and your OpenRouter key if you add one. They are encrypted, but the key is kept in the same folder. Anyone who can use your Windows account could read them
 - Extensions you add
 
 We cannot see any of this. You can clear history, cookies and website data in Settings. Private tabs do not add to your history, and their cookies are gone when you quit.
@@ -31,7 +31,8 @@ Like with any browser, the websites you visit see your IP address and what you d
 | --- | --- | --- |
 | Regularly, while Evic is open | GitHub | A request for new versions and for the lists of ads and trackers. The lists are checked on your computer, so nobody is told what you visit. You can turn off updates in Settings |
 | You search | The search engine you chose | Your search. If you turn on search suggestions, also what you type |
-| You use Browse for Me | Anthropic | Your question, sent with your own API key. Anthropic's terms and privacy policy apply |
+| You use Browse for Me | OpenRouter, which passes it on to the company behind the AI model and to a web search service | Your question, sent with your own OpenRouter key. [OpenRouter's privacy policy](https://openrouter.ai/privacy) and that of the model's company apply |
+| You add a shortcut to the new tab page | That website | A request for its icon, without cookies. The icon is then kept on your computer |
 | You translate a page | Google Translate | The address and text of that page |
 | You set a place for the weather | Open-Meteo | The name and coordinates of that place |
 | You choose random background photos | Lorem Picsum | A request for a photo |
