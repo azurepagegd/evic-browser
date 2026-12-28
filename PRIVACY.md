@@ -33,6 +33,7 @@ Like with any browser, the websites you visit see your IP address and what you d
 | You search | The search engine you chose | Your search. If you turn on search suggestions, also what you type |
 | You add a shortcut to the new tab page | That website | A request for its icon, without cookies. The icon is then kept on your computer |
 | You translate a page | Google Translate | The address and text of that page |
+| You search with Google Lens | Google | The picture, or the part of the page you chose. For a picture on a website, usually its address instead. If you are signed in to Google in Evic, Google can link this to your account |
 | You set a place for the weather | Open-Meteo | The name and coordinates of that place |
 | You choose random background photos | Lorem Picsum | A request for a photo |
 | Regularly, while Evic is open | Mozilla, which makes the engine inside Evic | Requests for security data and for updates to video parts, with the engine version and kind of Windows. Also a connection for website notifications |
