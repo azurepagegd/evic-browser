@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo-light.svg">
+    <img src="images/logo-dark.svg" alt="Evic Browser logo" width="240">
+  </picture>
+</p>
+
 # Evic Browser
 
 A calm, light web browser for Windows.
