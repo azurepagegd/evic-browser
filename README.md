@@ -1,12 +1,12 @@
 # Evic Browser
 
-A calm, light web browser for Windows, built on Chromium.
+A calm, light web browser for Windows.
 
 - Tabs you are not using shut down by themselves, so Evic stays light
 - Ad, tracker and cookie pop-up blocking is built in
-- Runs Chrome extensions, and most made for Firefox
+- Runs most extensions made for Chrome
+- Websites stay silent until you click on them
 - Browse for Me writes one page with sources from a web search, with your own Claude API key
-- Optional sign-in keeps bookmarks, settings and passwords the same on your computers
 
 ## Download
 
@@ -25,7 +25,8 @@ Google does not allow signing in from Evic yet. You may see "This browser or app
 ## Good to know
 
 - [Privacy policy](PRIVACY.md)
+- [Changed engine files](engine)
 - Questions and problems: notazurerl@evicmail.com
 
-Evic Browser is not open source. This page only holds its releases. © 2026 Evic. All rights reserved.
-It contains open-source parts, which keep their own licences. Those are listed in the file `LICENSES.txt` in Evic's program folder.
+Evic Browser is not open source. This page holds its releases, and the open-source files that it changed. © 2026 Evic. All rights reserved.
+It contains open-source parts, which keep their own licences. See `Licences.txt` in Evic's program folder, and [all licences](engine/licences.html).
