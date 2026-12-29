@@ -18,31 +18,19 @@ A calm, light web browser for Windows.
 ## Preview
 
 <p align="center">
-  <img src="images/1-welcome.png" alt="Evic Browser welcome screen" width="800">
+  <img src="images/1-welcome.png" alt="Evic Browser welcome screen" width="240">
+  <img src="images/2-layout.png" alt="Evic Browser layout" width="240">
+  <img src="images/3-themes.png" alt="Evic Browser themes" width="240">
 </p>
 
 <p align="center">
-  <img src="images/2-layout.png" alt="Evic Browser layout" width="800">
+  <img src="images/4-import.png" alt="Evic Browser import" width="240">
+  <img src="images/5-engine.png" alt="Evic Browser engine" width="240">
+  <img src="images/6-finishdefault.png" alt="Evic Browser finish default setup" width="240">
 </p>
 
 <p align="center">
-  <img src="images/3-themes.png" alt="Evic Browser themes" width="800">
-</p>
-
-<p align="center">
-  <img src="images/4-import.png" alt="Evic Browser import" width="800">
-</p>
-
-<p align="center">
-  <img src="images/5-engine.png" alt="Evic Browser engine" width="800">
-</p>
-
-<p align="center">
-  <img src="images/6-finishdefault.png" alt="Evic Browser finish default setup" width="800">
-</p>
-
-<p align="center">
-  <img src="images/7-newtab.png" alt="Evic Browser new tab" width="800">
+  <img src="images/7-newtab.png" alt="Evic Browser new tab" width="240">
 </p>
 
 ## What it can do
