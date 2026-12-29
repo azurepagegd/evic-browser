@@ -1,6 +1,6 @@
 # Evic Browser privacy policy
 
-Last changed: 28 December 2026
+Last changed: 29 December 2026
 
 Evic Browser is a web browser for Windows. This policy says what it keeps, what leaves your computer, and what you can do about it.
 
@@ -17,7 +17,7 @@ Evic saves these in your Windows user folder:
 - Passwords you choose to save, and your own details for filling in forms. They are encrypted, but the key is kept in the same folder. Anyone who can use your Windows account could read them
 - Extensions you add
 
-We cannot see any of this. You can clear history, cookies and website data in Settings. Private tabs do not add to your history, and their cookies are gone when you quit.
+We cannot see any of this. You can clear history, cookies and website data in Settings. Sites shown with Microsoft WebView2 keep their cookies apart, in the same Evic folder, and clearing cookies in Settings clears those too. Private tabs do not add to your history, and their cookies are gone when you quit.
 
 ## Accounts and sync
 
@@ -39,6 +39,8 @@ Like with any browser, the websites you visit see your IP address and what you d
 | Regularly, while Evic is open | Mozilla, which makes the engine inside Evic | Requests for security data and for updates to video parts, with the engine version and kind of Windows. Also a connection for website notifications |
 | Your extensions are checked | Mozilla | The IDs of the extensions you have, to look for updates and details |
 | Video parts are needed | Cisco and Google | A request for the parts that play some calls and protected videos |
+| You open Netflix or another streaming site with locked video, or choose the video fix for a site | Microsoft | Evic shows these sites with Microsoft WebView2. It can send Microsoft the addresses you open there, to check that they are safe, and diagnostic data, under Microsoft's own privacy policy. You can turn this off in Settings |
+| You agree to install WebView2 | Microsoft | A request for the installer |
 | You choose a DNS provider in Settings | Cloudflare, Quad9 or Google | The names of the websites you visit |
 | You add an extension from the Chrome Web Store | Google | Which extension you add |
 
