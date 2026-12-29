@@ -12,7 +12,7 @@ Evic Browser is a web browser for Windows. This policy says what it keeps, what 
 
 Evic saves these in your Windows user folder:
 
-- History, bookmarks, archived tabs, open tabs, downloads list, settings, shortcuts with their icons, and to-do list
+- History, bookmarks with their icons, reading list, archived tabs, open tabs, downloads list, settings, shortcuts with their icons, and to-do list
 - Cookies and other data that websites store
 - Passwords you choose to save, and your own details for filling in forms. They are encrypted, but the key is kept in the same folder. Anyone who can use your Windows account could read them
 - Extensions you add
@@ -32,6 +32,7 @@ Like with any browser, the websites you visit see your IP address and what you d
 | Regularly, while Evic is open | GitHub | A request for new versions and for the lists of ads and trackers. The lists are checked on your computer, so nobody is told what you visit. You can turn off updates in Settings |
 | You search | The search engine you chose | Your search. If you turn on search suggestions, also what you type |
 | You add a shortcut to the new tab page | That website | A request for its icon, without cookies. The icon is then kept on your computer |
+| You have a bookmark without an icon, for example after importing | That website | A request for its icon, without cookies. The icon is then kept on your computer |
 | You translate a page | Google Translate | The address and text of that page |
 | You search with Google Lens | Google | The picture, or the part of the page you chose. For a picture on a website, usually its address instead. If you are signed in to Google in Evic, Google can link this to your account |
 | You set a place for the weather | Open-Meteo | The name and coordinates of that place |
@@ -43,6 +44,7 @@ Like with any browser, the websites you visit see your IP address and what you d
 | You agree to install WebView2 | Microsoft | A request for the installer |
 | You choose a DNS provider in Settings | Cloudflare, Quad9 or Google | The names of the websites you visit |
 | You add an extension from the Chrome Web Store | Google | Which extension you add |
+| You add an extension from Mozilla's store | Mozilla | Which extension you add |
 
 Evic may also connect early to a website you are likely to open while you type its address. You can turn that off in Settings.
 

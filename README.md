@@ -15,6 +15,17 @@ A calm, light web browser for Windows.
 - Websites stay silent until you click on them
 - Brings your things over from your other browsers
 
+## What it can do
+
+- **Two layouts:** Evic's own, with the bar at the bottom, or the Classic Layout with tabs at the top
+- **Tabs:** group them, search them, or drag them into another window
+- **Side panel:** bookmarks, history, a reading list and Google Lens, next to the page
+- **Site panel:** see and change what a website may do, from the icon in the address bar. Each website also has its own settings page
+- **Extensions:** choose which ones show in the bar. Their options open over the page
+- **Passwords:** a key in the address bar shows the ones you saved for that website
+- **Bookmarks:** in folders, with icons that stay saved on your computer
+- **Streaming:** Netflix and similar sites open in a normal tab, with Microsoft WebView2
+
 ## Download
 
 Get `Evic-Browser-setup.exe` from the [latest release](https://github.com/azurepagegd/evic-browser/releases/latest). Evic then updates itself.
@@ -43,6 +54,10 @@ Google does not allow signing in from Evic yet. You may see "This browser or app
 - **If you have Firefox, Zen, LibreWolf or Waterfox:** sign in to Google there and close it. Then open Evic's Settings, Import, and bring over its cookies. This also signs you in to the other websites you use there. Google may ask you to sign in again later.
 - **If you have Chrome, Edge or Brave:** they lock their sign-ins, so those cannot be brought over. Your bookmarks, history and the rest of the list above do come over.
 - **Without a Google account:** YouTube and Google Search work without signing in, but Gmail and Google Drive do not. Many websites also let you sign in with an email address and password instead of the Google button.
+
+## Help
+
+Open the menu, then Help. Under Troubleshooting are fixes for a page that looks wrong or a video that does not play. Contact writes to us.
 
 ## Good to know
 
