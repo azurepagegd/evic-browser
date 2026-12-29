@@ -15,6 +15,36 @@ A calm, light web browser for Windows.
 - Websites stay silent until you click on them
 - Brings your things over from your other browsers
 
+## Preview
+
+<p align="center">
+  <img src="images/1-welcome.png" alt="Evic Browser welcome screen" width="800">
+</p>
+
+<p align="center">
+  <img src="images/2-layout.png" alt="Evic Browser layout" width="800">
+</p>
+
+<p align="center">
+  <img src="images/3-themes.png" alt="Evic Browser themes" width="800">
+</p>
+
+<p align="center">
+  <img src="images/4-import.png" alt="Evic Browser import" width="800">
+</p>
+
+<p align="center">
+  <img src="images/5-engine.png" alt="Evic Browser engine" width="800">
+</p>
+
+<p align="center">
+  <img src="images/6-finishdefault.png" alt="Evic Browser finish default setup" width="800">
+</p>
+
+<p align="center">
+  <img src="images/7-newtab.png" alt="Evic Browser new tab" width="800">
+</p>
+
 ## What it can do
 
 - **Two layouts:** Evic's own, with the bar at the bottom, or the Classic Layout with tabs at the top
