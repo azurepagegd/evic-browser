@@ -18,12 +18,12 @@ A calm, light web browser for Windows.
 ## Preview
 
 <p align="center">
-  <img src="images/1-welcome.png" alt="Evic Browser welcome screen" width="150">
-  <img src="images/2-layout.png" alt="Evic Browser layout" width="150">
-  <img src="images/3-themes.png" alt="Evic Browser themes" width="150">
-  <img src="images/4-import.png" alt="Evic Browser import" width="150">
-  <img src="images/5-engine.png" alt="Evic Browser engine" width="200">
-  <img src="images/6-finishdefault.png" alt="Evic Browser finish default setup" width="150">
+  <img src="images/1-welcome.png" alt="Evic Browser welcome screen" width="160">
+  <img src="images/2-layout.png" alt="Evic Browser layout" width="160">
+  <img src="images/3-themes.png" alt="Evic Browser themes" width="160">
+  <img src="images/4-import.png" alt="Evic Browser import" width="160">
+  <img src="images/5-engine.png" alt="Evic Browser engine" width="160">
+  <img src="images/6-finishdefault.png" alt="Evic Browser finish default setup" width="160">
 </p>
 
 <p align="center">
